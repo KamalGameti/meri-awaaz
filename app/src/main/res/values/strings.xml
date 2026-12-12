@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meri Awaaz</string>
+    <string name="hint_text">Yahan text likho…\nनमस्ते, यह मेरी आवाज़ है. Hello, this is my voice.</string>
+    <string name="btn_speak">Bolo</string>
+    <string name="btn_share">WAV share</string>
+    <string name="btn_import">Voice import (.zip)</string>
+    <string name="btn_delete">Selected voice delete</string>
+    <string name="speed">Speed</string>
+    <string name="voice">Voice</string>
+    <string name="hint_import">Voice zip me hona chahiye: model.onnx + tokens.txt + espeak-ng-data/ (train-piper.md dekho).</string>
+</resources>
